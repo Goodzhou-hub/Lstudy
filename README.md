@@ -31,9 +31,11 @@ linux/
 单文件直接编译：
 
 ```bash
-g++ -std=c++17 -Wall -Wextra -g main.cpp -o main
-./main
+g++ -std=c++17 -Wall -Wextra -g main.cpp -o main.out
+./main.out
 ```
+
+（编译输出统一用 `.out` 结尾，已被 `.gitignore` 忽略）
 
 多文件模块使用 `Makefile`（`make` 编译、`make clean` 清理）或 `CMakeLists.txt` 构建。
 
