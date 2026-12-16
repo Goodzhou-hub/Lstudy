@@ -1,0 +1,23 @@
+# 编译产物
+*.o
+*.obj
+*.a
+*.so
+*.out
+*.exe
+a.out
+*.dSYM/
+core
+core.*
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# 编辑器 / 系统文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
